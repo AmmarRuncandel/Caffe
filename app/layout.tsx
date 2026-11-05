@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Caffe POS — Sistem Kasir',
+  title: 'Caffe POS - Sistem Kasir',
   description: 'Sistem kasir modern untuk Caffe',
 };
 

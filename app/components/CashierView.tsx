@@ -108,7 +108,7 @@ export default function CashierView() {
             <CheckCircle size={20} />
             <div>
               <p className="font-semibold text-sm">Pesanan Berhasil!</p>
-              <p className="text-xs opacity-80">{lastOrder.customerName} — {lastOrder.id}</p>
+              <p className="text-xs opacity-80">{lastOrder.customerName} - {lastOrder.id}</p>
             </div>
             <button onClick={() => setShowSuccess(false)} className="ml-auto opacity-70 hover:opacity-100">
               <X size={16} />
